@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us — Tours & Travels</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/bootstrap.bundle.min.js"></script>
+    <script defer src="js/script.js"></script>
+</head>
+<body>
+
+    <!---navbar--->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><span class="brand-icon"><i class="fa-solid fa-plane-departure"></i></span>Tours &amp; Travels</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="booking.html">Bookings</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destination .html">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="packages .html">Packages</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+                </ul>
+                <a href="login.html" class="btn btn-outline-light">Login</a>
+                <a href="signup.html" class="btn btn-warning ms-lg-2">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!---page banner--->
+    <section class="page-banner" style="background-image: url('images/bg2.avif');">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Have a question or need help planning? We'd love to hear from you.</p>
+        </div>
+    </section>
+
+    <!---contact section--->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!---info cards--->
+                <div class="col-lg-4 d-flex flex-column gap-4">
+                    <div class="card border-0 shadow h-100 reveal">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="service-icon blue" style="width: 52px; height: 52px; font-size: 1.3rem; margin: 0; flex-shrink: 0;"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Our Office</h6>
+                                    <p class="text-muted small mb-0">123 Travel Street, Andheri West<br>Mumbai, Maharashtra 400053</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card border-0 shadow h-100 reveal">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="service-icon orange" style="width: 52px; height: 52px; font-size: 1.3rem; margin: 0; flex-shrink: 0;"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Phone &amp; Email</h6>
+                                    <p class="text-muted small mb-0">+91 98765 43210<br>info@tourstravels.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card border-0 shadow h-100 reveal">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="service-icon green" style="width: 52px; height: 52px; font-size: 1.3rem; margin: 0; flex-shrink: 0;"><i class="fa-solid fa-clock"></i></div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Working Hours</h6>
+                                    <p class="text-muted small mb-0">Mon – Sun: 9:00 AM – 9:00 PM<br>Emergency support: 24/7</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!---contact form--->
+                <div class="col-lg-8">
+                    <div class="card booking-card shadow h-100 reveal">
+                        <div class="card-header text-white py-3">
+                            <h3 class="h5 text-center mb-0"><i class="fa-solid fa-envelope-open-text me-2"></i>Send Us a Message</h3>
+                        </div>
+                        <div class="card-body p-4 p-md-5">
+                            <form id="contactForm">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="c-name" class="form-label">Full Name</label>
+                                        <input type="text" class="form-control form-control-lg" id="c-name" placeholder="Enter your name" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="c-email" class="form-label">Email Address</label>
+                                        <input type="email" class="form-control form-control-lg" id="c-email" placeholder="name@example.com" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="c-phone" class="form-label">Phone Number</label>
+                                        <input type="tel" class="form-control form-control-lg" id="c-phone" placeholder="+91 98765 43210">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="c-subject" class="form-label">Subject</label>
+                                        <select class="form-select form-select-lg" id="c-subject" required>
+                                            <option value="" selected disabled>Select a subject</option>
+                                            <option value="booking">Booking Enquiry</option>
+                                            <option value="package">Package Information</option>
+                                            <option value="complaint">Complaint / Feedback</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="c-message" class="form-label">Message</label>
+                                        <textarea class="form-control" id="c-message" rows="5" placeholder="How can we help you?" required></textarea>
+                                    </div>
+                                    <div class="col-12 mt-3">
+                                        <button type="submit" class="btn btn-success btn-lg w-100">Send Message <i class="fa-solid fa-paper-plane ms-2"></i></button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!---social strip--->
+    <section class="py-5 bg-light">
+        <div class="container text-center">
+            <h3 class="fw-bold reveal">Follow Us on Social Media</h3>
+            <p class="text-muted reveal">Get travel inspiration, offers and trip updates every day.</p>
+            <div class="d-flex justify-content-center gap-3 fs-3 reveal">
+                <a href="#" class="btn btn-primary rounded-circle" style="width: 52px; height: 52px; line-height: 52px;" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="btn btn-danger rounded-circle" style="width: 52px; height: 52px; line-height: 52px;" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="btn btn-info rounded-circle text-white" style="width: 52px; height: 52px; line-height: 52px;" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="btn btn-danger rounded-circle" style="width: 52px; height: 52px; line-height: 52px;" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!---footer--->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold text-white mb-3"><i class="fa-solid fa-plane-departure me-2"></i>Tours &amp; Travels</h5>
+                    <p>Your trusted travel partner for unforgettable journeys. We craft experiences that last a lifetime.</p>
+                    <div class="d-flex gap-3 fs-5">
+                        <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold text-white mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html">Home</a></li>
+                        <li class="mb-2"><a href="about.html">About Us</a></li>
+                        <li class="mb-2"><a href="packages .html">Packages</a></li>
+                        <li class="mb-2"><a href="destination .html">Destinations</a></li>
+                        <li class="mb-2"><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold text-white mb-3">Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fa-solid fa-location-dot me-2"></i>123 Travel Street, Mumbai, India</li>
+                        <li class="mb-2"><i class="fa-solid fa-phone me-2"></i>+91 98765 43210</li>
+                        <li class="mb-2"><i class="fa-solid fa-envelope me-2"></i>info@tourstravels.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row align-items-center g-3 mb-4">
+                <div class="col-lg-5">
+                    <h5 class="fw-bold text-white mb-1">Subscribe to Our Newsletter</h5>
+                    <p class="mb-0 small">Get travel tips, offers and inspiration in your inbox.</p>
+                </div>
+                <div class="col-lg-7">
+                    <form class="newsletter-form d-flex" onsubmit="event.preventDefault(); this.reset(); alert('Thank you for subscribing!');">
+                        <input type="email" class="form-control" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-warning">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary">
+            <p class="text-center mb-0">&copy; 2026 Tours &amp; Travels | Designed with Bootstrap</p>
+        </div>
+    </footer>
+
+</body>
+</html>
